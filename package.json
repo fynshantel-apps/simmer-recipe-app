@@ -10,7 +10,7 @@
     "preview": "vite preview",
     "desktop": "electron .",
     "desktop:dev": "vite",
-    "dist:win": "npm run build && electron-builder --win nsis portable"
+    "dist:win": "npm run build && electron-builder --win nsis portable --publish never"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",
